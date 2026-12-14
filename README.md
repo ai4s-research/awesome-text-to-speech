@@ -250,6 +250,7 @@
 - [neonbjb/tortoise-tts](https://github.com/neonbjb/tortoise-tts) — Quality-first autoregressive multi-voice TTS; slow but historically influential for expressive cloning (2022).
 - [suno-ai/bark](https://github.com/suno-ai/bark) — Transformer text-to-audio generating speech plus nonverbal sounds/music; MIT-licensed and widely forked (2023).
 - [OHF-Voice/piper1-gpl](https://github.com/OHF-Voice/piper1-gpl) — Actively-maintained successor to Piper, a fast fully-local neural TTS engine (the legacy `rhasspy/piper` is archived) (ongoing).
+- [audio.cpp](https://github.com/0xShug0/audio.cpp) — Native C++ audio inference engine built on ggml that brings llama.cpp-style GGUF quantization and zero-Python deployment to 170+ TTS, voice-cloning, and audio model families (Qwen3-TTS, CosyVoice 3, Fish S2/Drama 3, Voxtral, Chatterbox, LongCat-AudioDiT2, Kokoro, and more); runs across CPU, CUDA, ROCm, Vulkan, Metal, and browser WebGPU with an OpenAI-compatible server and built-in WebUI (Apache-2.0) (2026).
 - [SuperClonica](https://superclonica.com/en/superclonica) — Apache-2.0 offline engine for the open-weight Supertonic 3 model (31 languages, ONNX Runtime on CPU or CUDA); same voice files, measured 1.6–1.7x faster than the stock runtime, pip and Docker (2026).
 - [AudioSmith](https://github.com/hehehai/AudioSmith) — AGPL-3.0 macOS app (Go/Swift, no Python) running Qwen3-TTS, Kokoro, Chatterbox Turbo, VoxCPM2 and open dialogue models natively on Apple silicon via MLX; adds voice cloning, an OpenAI-compatible local speech API and an MCP server (2026).
 
