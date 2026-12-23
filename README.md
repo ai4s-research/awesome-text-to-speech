@@ -263,6 +263,7 @@
 - [SuperClonica](https://superclonica.com/en/superclonica) — Apache-2.0 offline engine for the open-weight Supertonic 3 model (31 languages, ONNX Runtime on CPU or CUDA); same voice files, measured 1.6–1.7x faster than the stock runtime, pip and Docker (2026).
 - [AudioSmith](https://github.com/hehehai/AudioSmith) — AGPL-3.0 macOS app (Go/Swift, no Python) running Qwen3-TTS, Kokoro, Chatterbox Turbo, VoxCPM2 and open dialogue models natively on Apple silicon via MLX; adds voice cloning, an OpenAI-compatible local speech API and an MCP server (2026).
 - [Narrata](https://github.com/Kernel-Hunter/narrata) — MIT-licensed read-aloud web app and Chrome extension that runs Kokoro-82M (and Piper voices) in the browser through ONNX Runtime Web, on WebGPU or WebAssembly, with word-level highlighting for PDFs, EPUBs and web pages (2026).
+- [Codeep Voice](https://wordpress.org/plugins/codeep-voice-for-posts/) — GPL-2.0-or-later WordPress plugin that runs Kokoro-82M, Piper and Supertonic 3 in the author's browser on WebGPU or WebAssembly and saves each post as an MP3 with a player, so visitors download only the audio; reads six languages with no server or API key (2026).
 
 ## 💼 Commercial & Closed Systems
 
