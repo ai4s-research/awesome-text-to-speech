@@ -266,6 +266,7 @@
 - [SuperClonica](https://superclonica.com/en/superclonica) — Apache-2.0 offline engine for the open-weight Supertonic 3 model (31 languages, ONNX Runtime on CPU or CUDA); same voice files, measured 1.6–1.7x faster than the stock runtime, pip and Docker (2026).
 - [AudioSmith](https://github.com/hehehai/AudioSmith) — AGPL-3.0 macOS app (Go/Swift, no Python) running Qwen3-TTS, Kokoro, Chatterbox Turbo, VoxCPM2 and open dialogue models natively on Apple silicon via MLX; adds voice cloning, an OpenAI-compatible local speech API and an MCP server (2026).
 - [Narrata](https://github.com/Kernel-Hunter/narrata) — MIT-licensed read-aloud web app and Chrome extension that runs Kokoro-82M (and Piper voices) in the browser through ONNX Runtime Web, on WebGPU or WebAssembly, with word-level highlighting for PDFs, EPUBs and web pages (2026).
+- [Ouba Labs Audiobook Extensions & Studio](https://github.com/ouba-studio/ouba-extensions) — MIT-licensed browser-local multi-voice audiobook toolkit and extensions (Chrome, Edge, Firefox, Opera, plus AO3 userscript) running Kokoro-82M in WebGPU/WASM with automatic dialogue speaker casting, custom pronunciation overrides, ambient mixing, and client-side `.wav` export (2026).
 
 ## 💼 Commercial & Closed Systems
 
